@@ -24,10 +24,10 @@ class HomePage extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: const Text('Coffee Shop'),
-      backgroundColor: Colors.brown,
-      foregroundColor: Colors.white,
+        backgroundColor: Colors.brown,
+        foregroundColor: Colors.white,
       ),
-      body: const Center(child: Text('Coffee Shop')),
+      body: Center(child: Image.asset('lib/images/cup-of-coffee.png')),
     );
   }
 }
