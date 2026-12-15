@@ -22,7 +22,11 @@ class HomePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Coffee Shop')),
+      appBar: AppBar(
+        title: const Text('Coffee Shop'),
+      backgroundColor: Colors.brown,
+      foregroundColor: Colors.white,
+      ),
       body: const Center(child: Text('Coffee Shop')),
     );
   }
