@@ -21,10 +21,9 @@ class HomePage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const Scaffold(
-      body: Center(
-        child: Text('Coffee Shop'),
-      ),
+    return Scaffold(
+      appBar: AppBar(title: const Text('Coffee Shop')),
+      body: const Center(child: Text('Coffee Shop')),
     );
   }
 }
