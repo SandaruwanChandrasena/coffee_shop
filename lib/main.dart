@@ -28,7 +28,7 @@ class HomePage extends StatelessWidget {
     {
       'name': 'Espresso',
       'price': 'Rs. 450',
-      'image': 'lib/images/expresso.png',
+      'image': 'lib/images/espresso.png',
     },
     {
       'name': 'Iced Coffee',
@@ -50,6 +50,7 @@ class HomePage extends StatelessWidget {
         itemBuilder: (context, index) {
           final coffee = coffees[index];
           return ListTile(
+            leading: Image.asset(coffee['image']!),
             title: Text(coffee['name']!),
             subtitle: Text(coffee['price']!),
           );
