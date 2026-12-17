@@ -19,6 +19,24 @@ class MyApp extends StatelessWidget {
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
 
+  final List<Map<String, String>> coffees = const [
+    {
+      'name': 'Latte',
+      'price': 'Rs. 650',
+      'image': 'lib/images/coffee-latte.png',
+    },
+    {
+      'name': 'Espresso',
+      'price': 'Rs. 450',
+      'image': 'lib/images/expresso.png',
+    },
+    {
+      'name': 'Iced Coffee',
+      'price': 'Rs. 550',
+      'image': 'lib/images/ice-coffee.png',
+    },
+  ];
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
