@@ -51,6 +51,9 @@ class HomePage extends StatelessWidget {
           final coffee = coffees[index];
           return Card(
             margin: const EdgeInsets.all(12),
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(16),
+            ),
             child: Row(
               children: [
                 Image.asset(
@@ -59,7 +62,7 @@ class HomePage extends StatelessWidget {
                   height: 100,
                   fit: BoxFit.contain,
                 ),
-                const SizedBox(width: 12,),
+                const SizedBox(width: 12),
                 Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
@@ -67,8 +70,7 @@ class HomePage extends StatelessWidget {
                       coffee['name']!,
                       style: const TextStyle(
                         fontSize: 20,
-                        fontWeight: FontWeight.bold, 
-                        
+                        fontWeight: FontWeight.bold,
                       ),
                     ),
                     Text(
