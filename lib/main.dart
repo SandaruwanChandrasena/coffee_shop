@@ -1,4 +1,6 @@
 import 'package:material_ui/material_ui.dart';
+import 'data/coffee_data.dart';
+import 'models/coffee.dart';
 
 void main() {
   runApp(const MyApp());
@@ -18,24 +20,6 @@ class MyApp extends StatelessWidget {
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
-
-  final List<Map<String, String>> coffees = const [
-    {
-      'name': 'Latte',
-      'price': 'Rs. 650',
-      'image': 'lib/images/coffee-latte.png',
-    },
-    {
-      'name': 'Espresso',
-      'price': 'Rs. 450',
-      'image': 'lib/images/espresso.png',
-    },
-    {
-      'name': 'Iced Coffee',
-      'price': 'Rs. 550',
-      'image': 'lib/images/ice-coffee.png',
-    },
-  ];
 
   @override
   Widget build(BuildContext context) {
@@ -60,7 +44,7 @@ class HomePage extends StatelessWidget {
             child: Column(
               children: [
                 Image.asset(
-                  coffee['image']!,
+                  coffee.image,
                   width: 100,
                   height: 100,
                   fit: BoxFit.contain,
@@ -70,14 +54,14 @@ class HomePage extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      coffee['name']!,
+                      coffee.name,
                       style: const TextStyle(
                         fontSize: 20,
                         fontWeight: FontWeight.bold,
                       ),
                     ),
                     Text(
-                      coffee['price']!,
+                      coffee.price,
                       style: const TextStyle(fontSize: 16, color: Colors.brown),
                     ),
                   ],
