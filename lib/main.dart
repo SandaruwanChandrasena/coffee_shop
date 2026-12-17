@@ -50,6 +50,7 @@ class HomePage extends StatelessWidget {
         itemBuilder: (context, index) {
           final coffee = coffees[index];
           return Card(
+            margin: const EdgeInsets.all(12),
             child: Row(
               children: [
                 Image.asset(
@@ -58,6 +59,7 @@ class HomePage extends StatelessWidget {
                   height: 100,
                   fit: BoxFit.contain,
                 ),
+                const SizedBox(width: 12,),
                 Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
