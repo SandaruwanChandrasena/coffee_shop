@@ -45,7 +45,10 @@ class HomePage extends StatelessWidget {
         backgroundColor: Colors.brown,
         foregroundColor: Colors.white,
       ),
-      body: ListView.builder(
+      body: GridView.builder(
+        gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
+          crossAxisCount: 2,
+        ),
         itemCount: coffees.length,
         itemBuilder: (context, index) {
           final coffee = coffees[index];
