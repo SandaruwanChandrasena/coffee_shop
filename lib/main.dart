@@ -45,7 +45,16 @@ class HomePage extends StatelessWidget {
         backgroundColor: Colors.brown,
         foregroundColor: Colors.white,
       ),
-      body: Center(child: Image.asset('lib/images/cup-of-coffee.png')),
+      body: ListView.builder(
+        itemCount: coffees.length,
+        itemBuilder: (context, index) {
+          final coffee = coffees[index];
+          return ListTile(
+            title: Text(coffee['name']!),
+            subtitle: Text(coffee['price']!),
+          );
+        },
+      ),
     );
   }
 }
