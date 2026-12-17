@@ -60,12 +60,24 @@ class HomePage extends StatelessWidget {
                 ),
                 Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [Text(coffee['name']!), Text(coffee['price']!)],
+                  children: [
+                    Text(
+                      coffee['name']!,
+                      style: const TextStyle(
+                        fontSize: 20,
+                        fontWeight: FontWeight.bold, 
+                        
+                      ),
+                    ),
+                    Text(
+                      coffee['price']!,
+                      style: const TextStyle(fontSize: 16, color: Colors.brown),
+                    ),
+                  ],
                 ),
               ],
             ),
           );
-          
         },
       ),
     );
