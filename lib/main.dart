@@ -50,7 +50,7 @@ class HomePage extends StatelessWidget {
         itemBuilder: (context, index) {
           final coffee = coffees[index];
           return ListTile(
-            leading: Image.asset(coffee['image']!, width: 60, height: 60,),
+            leading: Image.asset(coffee['image']!, width: 80, height: 80, fit: BoxFit.contain,),
             title: Text(coffee['name']!),
             subtitle: Text(coffee['price']!),
           );
