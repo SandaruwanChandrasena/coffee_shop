@@ -54,7 +54,7 @@ class HomePage extends StatelessWidget {
             shape: RoundedRectangleBorder(
               borderRadius: BorderRadius.circular(16),
             ),
-            child: Row(
+            child: Column(
               children: [
                 Image.asset(
                   coffee['image']!,
@@ -62,7 +62,7 @@ class HomePage extends StatelessWidget {
                   height: 100,
                   fit: BoxFit.contain,
                 ),
-                const SizedBox(width: 12),
+                const SizedBox(height: 12),
                 Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
